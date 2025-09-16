@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>给何琼桂宝宝</title>
+</head>
+<body>
+    <h1 style="color:rgba(0, 157, 255, 0.785)">
+        <div style="text-align: center;">
+           此网站给最爱的何琼桂宝宝
+        </div><!--文字居中-->>
+    </h1>
+    <h1 style="color:rgba(0, 140, 255, 0.878);">
+        <div style="text-align: center;">
+            公主请播放音乐
+        </div><!--文字居中-->>
+    </h1>
+        <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>音频播放器居中</title>
+    <style>
+        .audio-container {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="audio-container">
+        <audio controls>
+            <source src="告五人 - 爱人错过.flac" type="audio/mpeg">
+        </audio>
+    </div>
+</body>
+</html>
+
+        <head>
+        <style>
+            body {
+                background-color:bisque
+            }
+        </style>
+    </head><!--改变网页背景颜色-->>
+    <br>
+    <h2>
+        <div style="text-align: center;">
+            <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>点击后逐个显示文字</title>
+    <style>
+        #text-container {
+            font-size: 20px;
+            min-height: 30px; /* 避免容器高度变化太突兀 */
+        }
+        button {
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- 点击按钮 -->
+    <button id="start-btn">点击开始显示文字</button>
+    <!-- 文字显示容器 -->
+    <div id="text-container"></div>
+
+    <script>
+        // 要逐个显示的文字
+        const text = "2025年7月7日你正式接受了我的告白,到现在已经是我们在一起的91天了,现在请点击下面这个视频"
+        const container = document.getElementById("text-container");
+        const btn = document.getElementById("start-btn");
+        
+        let index = 0; // 记录当前显示到第几个字符
+        let timer = null; // 定时器ID，用于清除定时器
+        
+        // 点击按钮时触发文字逐个显示
+        btn.addEventListener("click", function () {
+            // 防止重复点击多次触发，先清空容器和定时器
+            container.textContent = "";
+            clearInterval(timer);
+            index = 0;
+            
+            // 启动定时器，逐个添加字符
+            timer = setInterval(() => {
+                if (index < text.length) {
+                    container.textContent += text.charAt(index);
+                    index++;
+                } else {
+                    clearInterval(timer); // 文字显示完毕，清除定时器
+                }
+            }, 200); // 每200毫秒显示一个字符，可调整速度
+        });
+    </script>
+</body>
+</html>
+    <h1 style="color:rgba(0, 157, 255, 0.785)">此片致小寿星宝宝</h1>
+        </div><!--文字居中-->>
+    </h2>
+    <div style="text-align: center;">
+            <video width="600" height="380" controls>
+    <source src="半成品.mp4" tape="video.mp4">
+</video><br><!--插入视频-->>
+        </div><!--文字居中-->>
+        
+</body>
+</html>
+
+
